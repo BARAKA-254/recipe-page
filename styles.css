@@ -1,0 +1,12 @@
+body {
+    background-color: rgb(205, 176, 230);
+}
+
+h1 {
+    color: red;
+}
+
+.homepage-button {
+    background-color: rgb(8, 108, 195);
+    color: red;
+}
